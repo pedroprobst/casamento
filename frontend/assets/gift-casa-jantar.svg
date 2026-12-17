@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Jogo de Jantar">
+  <rect width="400" height="280" fill="#F4F0E8"/>
+  <circle cx="200" cy="140" r="76" fill="#FAF8F4" stroke="#B89B5E" stroke-width="2.5"/>
+  <circle cx="200" cy="140" r="50" fill="none" stroke="#7B8C6F" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M106 96 L106 184 M98 96 L98 124 M114 96 L114 124" stroke="#5F6F52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M294 96 L294 184 M294 96 C306 105 306 130 294 138" fill="none" stroke="#5F6F52" stroke-width="3" stroke-linecap="round"/>
+</svg>

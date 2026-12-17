@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Bangalô à Beira-Mar">
+  <rect width="400" height="280" fill="#F5F1E8"/>
+  <circle cx="288" cy="84" r="24" fill="#B89B5E" opacity="0.5"/>
+  <polygon points="116,144 200,82 284,144" fill="#B89B5E" opacity="0.8"/>
+  <rect x="136" y="144" width="128" height="66" fill="#FAF8F4" stroke="#5F6F52" stroke-width="2.5"/>
+  <rect x="184" y="164" width="32" height="46" fill="#5F6F52" opacity="0.25"/>
+  <path d="M70 226 Q135 214 200 226 T330 226" fill="none" stroke="#7B8C6F" stroke-width="2.5"/>
+</svg>

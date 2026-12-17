@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3F4B36">
+  <title>Painel dos Noivos | Evelyn &amp; Ramon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- TELA DE LOGIN -->
+  <div class="admin-login-wrap" id="adminLoginView">
+    <div class="admin-login-card">
+      <span class="section__eyebrow">Área Restrita</span>
+      <h1 style="font-family: var(--font-serif); font-size: 2rem; margin: 0 0 0.4rem; color: var(--olive-deep);">
+        Evelyn &amp; Ramon
+      </h1>
+      <p style="margin: 0 0 1.35rem; font-size: 0.9rem; color: var(--text-muted);">
+        Digite a senha configurada em <code>ADMIN_PASSWORD</code> para acessar confirmações, presentes Pix e recados.
+      </p>
+
+      <form id="adminLoginForm">
+        <div class="form-field">
+          <label for="adminPassword">Senha de acesso</label>
+          <input type="password" id="adminPassword" required placeholder="••••••••">
+        </div>
+        <div class="form-feedback" id="adminLoginError"></div>
+        <div style="margin-top: 1.2rem; display: grid; gap: 0.75rem;">
+          <button type="submit" class="btn btn--primary btn--block" id="adminLoginBtn">Entrar no Painel</button>
+          <a href="/" class="btn btn--ghost btn--block">Voltar para o site</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- DASHBOARD ADMIN -->
+  <div id="adminAppView" hidden>
+    <header class="admin-topbar">
+      <div class="container admin-topbar__inner">
+        <div>
+          <h1 id="adminAppHeading" tabindex="-1">Painel Administrativo • Evelyn &amp; Ramon</h1>
+          <small id="adminModeIndicator" style="opacity: 0.8;"></small>
+        </div>
+        <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+          <a href="/" class="btn btn--ghost btn--sm">Ver Site</a>
+          <button type="button" class="btn btn--gold btn--sm" id="adminRefreshBtn">Atualizar</button>
+          <button type="button" class="btn btn--ghost btn--sm" id="adminLogoutBtn">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding-bottom: 4rem;">
+      <!-- KPIs -->
+      <section class="kpi-grid" aria-label="Resumo geral">
+        <article class="kpi-card">
+          <div class="kpi-card__label">Convidados Confirmados</div>
+          <div class="kpi-card__value" id="kpiConfirmedPeople">0</div>
+          <div class="kpi-card__sub" id="kpiConfirmedBreakdown">0 adultos • 0 crianças</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-card__label">Respostas RSVP</div>
+          <div class="kpi-card__value" id="kpiRsvpCount">0</div>
+          <div class="kpi-card__sub" id="kpiRsvpBreakdown">0 sim • 0 não</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-card__label">Arrecadado via Pix</div>
+          <div class="kpi-card__value" id="kpiTotalRaised">R$ 0,00</div>
+          <div class="kpi-card__sub" id="kpiOrdersBreakdown">0 pagos • 0 pendentes</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-card__label">Mural de Recados</div>
+          <div class="kpi-card__value" id="kpiMessagesCount">0</div>
+          <div class="kpi-card__sub">Mensagens registradas</div>
+        </article>
+      </section>
+
+      <!-- ABAS -->
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="filter-pill is-active" data-tab="rsvps">Convidados (RSVP)</button>
+        <button type="button" class="filter-pill" data-tab="orders">Presentes &amp; Pix</button>
+        <button type="button" class="filter-pill" data-tab="presents">Gerenciar Catálogo</button>
+        <button type="button" class="filter-pill" data-tab="messages">Mural de Recados</button>
+      </div>
+
+      <!-- TAB 1: RSVPs -->
+      <section class="admin-panel is-active" id="tab-rsvps">
+        <div class="admin-panel__head">
+          <h2 style="font-family: var(--font-serif); margin: 0; color: var(--olive-deep);">Lista de Confirmações (RSVP)</h2>
+          <button type="button" class="btn btn--primary btn--sm" id="exportCsvBtn">Exportar CSV</button>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Convidado</th>
+                <th>WhatsApp</th>
+                <th>Status</th>
+                <th>Adultos</th>
+                <th>Crianças</th>
+                <th>Acompanhantes / Observações</th>
+                <th>Data</th>
+                <th>Ação</th>
+              </tr>
+            </thead>
+            <tbody id="rsvpsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: PEDIDOS PIX / PRESENTES -->
+      <section class="admin-panel" id="tab-orders">
+        <div class="admin-panel__head">
+          <h2 style="font-family: var(--font-serif); margin: 0; color: var(--olive-deep);">Presentes Recebidos (Físicos &amp; Pix)</h2>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Pedido</th>
+                <th>Presente</th>
+                <th>Modalidade</th>
+                <th>Convidado</th>
+                <th>Contato</th>
+                <th>Valor</th>
+                <th>Status</th>
+                <th>Mensagem</th>
+                <th>Ação</th>
+              </tr>
+            </thead>
+            <tbody id="ordersTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 3: GERENCIAR PRESENTES -->
+      <section class="admin-panel" id="tab-presents">
+        <div class="admin-panel__head">
+          <h2 style="font-family: var(--font-serif); margin: 0; color: var(--olive-deep);">Catálogo de Presentes</h2>
+          <button type="button" class="btn btn--primary btn--sm" id="newPresentBtn">+ Novo Presente</button>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Presente</th>
+                <th>Categoria</th>
+                <th>Valor</th>
+                <th>Recebidos</th>
+                <th>Regra</th>
+                <th>Status</th>
+                <th>Visibilidade</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="presentsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4: RECADOS -->
+      <section class="admin-panel" id="tab-messages">
+        <div class="admin-panel__head">
+          <h2 style="font-family: var(--font-serif); margin: 0; color: var(--olive-deep);">Gerenciar Recados</h2>
+        </div>
+        <div class="table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Autor</th>
+                <th>Origem</th>
+                <th>Mensagem</th>
+                <th>Visível</th>
+                <th>Data</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="messagesTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL ADICIONAR/EDITAR PRESENTE -->
+  <div class="modal-backdrop" id="presentModalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="presentModalTitle">
+      <button type="button" class="modal__close" id="presentModalClose" aria-label="Fechar">&times;</button>
+      <div class="modal__header">
+        <span class="modal__eyebrow">Catálogo</span>
+        <h3 class="modal__title" id="presentModalTitle">Novo Presente</h3>
+      </div>
+
+      <form id="presentForm">
+        <input type="hidden" id="presentEditId">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="presentTitle">Título *</label>
+            <input type="text" id="presentTitle" required>
+          </div>
+          <div class="form-grid form-grid--2">
+            <div class="form-field">
+              <label for="presentCategory">Categoria *</label>
+              <select id="presentCategory" required>
+                <option value="Casa Nova">Casa Nova</option>
+                <option value="Lua de Mel">Lua de Mel</option>
+                <option value="Experiências">Experiências</option>
+                <option value="Cotas Divertidas">Cotas Divertidas</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="presentPrice">Valor (R$) *</label>
+              <input type="number" id="presentPrice" step="0.01" min="1" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="presentImage">URL da Imagem *</label>
+            <input type="text" id="presentImage" value="/assets/gift-casa-jantar.svg" required>
+          </div>
+          <div class="form-field">
+            <label for="presentDesc">Descrição *</label>
+            <textarea id="presentDesc" rows="3" required></textarea>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="presentActive" checked>
+            <span>Presente ativo e visível para os convidados</span>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" id="presentAlwaysAvailable">
+            <span>Manter sempre disponível (permite receber mais de uma vez)</span>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" id="presentGifted">
+            <span>Marcado como "Presenteado" (desmarque para reabrir na lista)</span>
+          </label>
+        </div>
+
+        <div class="form-feedback" id="presentFormError"></div>
+
+        <div style="margin-top: 1.25rem;">
+          <button type="submit" class="btn btn--primary btn--block" id="presentSaveBtn">Salvar Presente</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

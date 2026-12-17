@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Dia de Spa">
+  <rect width="400" height="280" fill="#EFECE3"/>
+  <ellipse cx="200" cy="182" rx="80" ry="24" fill="#7B8C6F" opacity="0.35"/>
+  <ellipse cx="200" cy="148" rx="56" ry="20" fill="#5F6F52" opacity="0.5"/>
+  <ellipse cx="200" cy="118" rx="34" ry="15" fill="#B89B5E" opacity="0.65"/>
+  <path d="M126 112 C146 96, 160 118, 140 132 C128 128, 122 120, 126 112 Z" fill="#5F6F52" opacity="0.45"/>
+</svg>

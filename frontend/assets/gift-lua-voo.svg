@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Passagens Lua de Mel">
+  <rect width="400" height="280" fill="#F2EFE7"/>
+  <circle cx="200" cy="140" r="82" fill="#5F6F52" opacity="0.12"/>
+  <path d="M120 162 L278 112 L252 146 L274 170 L236 164 L212 186 L204 156 L120 162 Z" fill="#5F6F52" stroke="#3F4B36" stroke-width="2"/>
+  <path d="M110 198 Q195 186 290 140" fill="none" stroke="#B89B5E" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Galeria 3 - O pedido">
+  <rect width="600" height="450" fill="#F5F1E8"/>
+  <rect x="20" y="20" width="560" height="410" rx="12" fill="none" stroke="#B89B5E" stroke-width="1.2"/>
+  <circle cx="300" cy="195" r="44" fill="none" stroke="#B89B5E" stroke-width="4"/>
+  <polygon points="300,125 320,148 300,162 280,148" fill="#B89B5E" opacity="0.7"/>
+  <text x="300" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#3F4B36">O Pedido de Casamento</text>
+  <text x="300" y="333" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6E7469" letter-spacing="2">FOTO DO CASAL 03</text>
+</svg>

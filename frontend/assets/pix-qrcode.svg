@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="QR Code Pix Evelyn e Ramon">
+  <rect width="260" height="260" rx="14" fill="#FAF8F4"/>
+  <rect x="8" y="8" width="244" height="244" rx="10" fill="none" stroke="#B89B5E" stroke-width="1.5"/>
+  <!-- Marcadores de canto estilo QR Code -->
+  <rect x="26" y="26" width="52" height="52" rx="4" fill="none" stroke="#2C3028" stroke-width="8"/>
+  <rect x="42" y="42" width="20" height="20" fill="#2C3028"/>
+  <rect x="182" y="26" width="52" height="52" rx="4" fill="none" stroke="#2C3028" stroke-width="8"/>
+  <rect x="198" y="42" width="20" height="20" fill="#2C3028"/>
+  <rect x="26" y="182" width="52" height="52" rx="4" fill="none" stroke="#2C3028" stroke-width="8"/>
+  <rect x="42" y="198" width="20" height="20" fill="#2C3028"/>
+  <!-- Módulos centrais ilustrativos -->
+  <g fill="#2C3028">
+    <rect x="94" y="28" width="12" height="12"/><rect x="118" y="28" width="12" height="12"/><rect x="142" y="28" width="12" height="12"/>
+    <rect x="94" y="52" width="12" height="12"/><rect x="130" y="52" width="24" height="12"/>
+    <rect x="28" y="94" width="12" height="12"/><rect x="52" y="94" width="24" height="12"/><rect x="94" y="94" width="12" height="12"/><rect x="118" y="94" width="24" height="12"/><rect x="154" y="94" width="12" height="12"/><rect x="190" y="94" width="24" height="12"/><rect x="222" y="94" width="12" height="12"/>
+    <rect x="40" y="118" width="24" height="12"/><rect x="76" y="118" width="12" height="12"/><rect x="106" y="118" width="48" height="24" rx="4" fill="#5F6F52"/><rect x="166" y="118" width="12" height="12"/><rect x="190" y="118" width="12" height="12"/><rect x="214" y="118" width="20" height="12"/>
+    <rect x="28" y="142" width="12" height="12"/><rect x="64" y="142" width="24" height="12"/><rect x="166" y="142" width="24" height="12"/><rect x="202" y="142" width="12" height="12"/><rect x="222" y="142" width="12" height="12"/>
+    <rect x="94" y="166" width="12" height="12"/><rect x="118" y="166" width="12" height="12"/><rect x="142" y="166" width="24" height="12"/><rect x="182" y="166" width="12" height="12"/><rect x="210" y="166" width="24" height="12"/>
+    <rect x="94" y="190" width="24" height="12"/><rect x="130" y="190" width="12" height="12"/><rect x="154" y="190" width="12" height="12"/><rect x="182" y="190" width="24" height="12"/><rect x="218" y="190" width="16" height="12"/>
+    <rect x="94" y="214" width="12" height="12"/><rect x="118" y="214" width="24" height="12"/><rect x="166" y="214" width="12" height="12"/><rect x="194" y="214" width="20" height="12"/><rect x="222" y="214" width="12" height="12"/>
+  </g>
+  <text x="130" y="134" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FAF8F4">PIX</text>
+  <text x="130" y="246" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5F655A" letter-spacing="1.2">TROCAR PELO QR CODE REAL EM /assets/pix-qrcode.svg</text>
+</svg>

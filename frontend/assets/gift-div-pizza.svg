@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Fundo da Pizza de Domingo">
+  <rect width="400" height="280" fill="#F5F0E6"/>
+  <polygon points="200,66 294,206 106,206" fill="#E8D8B5" stroke="#B89B5E" stroke-width="3"/>
+  <path d="M100 198 Q200 218 300 198" fill="none" stroke="#B89B5E" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="134" r="13" fill="#5F6F52" opacity="0.7"/>
+  <circle cx="174" cy="172" r="12" fill="#B89B5E" opacity="0.8"/>
+  <circle cx="228" cy="172" r="12" fill="#5F6F52" opacity="0.7"/>
+</svg>

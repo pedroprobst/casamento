@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Jogo de Lençol">
+  <rect width="400" height="280" fill="#F3EFE6"/>
+  <rect x="100" y="95" width="200" height="105" rx="14" fill="#FAF8F4" stroke="#7B8C6F" stroke-width="2.5"/>
+  <rect x="122" y="78" width="70" height="32" rx="10" fill="#E3DDD0" stroke="#B89B5E" stroke-width="2"/>
+  <rect x="208" y="78" width="70" height="32" rx="10" fill="#E3DDD0" stroke="#B89B5E" stroke-width="2"/>
+  <line x1="100" y1="145" x2="300" y2="145" stroke="#B89B5E" stroke-width="2"/>
+</svg>

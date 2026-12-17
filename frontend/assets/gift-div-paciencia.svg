@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Taxa de Paciência no Shopping">
+  <rect width="400" height="280" fill="#F2EDE4"/>
+  <rect x="128" y="98" width="94" height="106" rx="10" fill="#5F6F52" opacity="0.85"/>
+  <path d="M152 98 C152 72, 198 72, 198 98" fill="none" stroke="#B89B5E" stroke-width="4"/>
+  <rect x="184" y="116" width="88" height="94" rx="10" fill="#B89B5E" opacity="0.85"/>
+  <path d="M206 116 C206 92, 250 92, 250 116" fill="none" stroke="#3F4B36" stroke-width="4"/>
+</svg>

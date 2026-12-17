@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5F6F52">
+  <meta name="description"
+    content="Site oficial do casamento de Evelyn &amp; Ramon — Confirme sua presença, confira os detalhes do grande dia e escolha um presente especial via Pix.">
+  <title>Evelyn &amp; Ramon | Nosso Casamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#topo" class="nav__brand">Evelyn <span>&amp;</span> Ramon</a>
+      <button type="button" class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Navegação principal">
+        <a href="#grande-dia" class="nav__link">O Grande Dia</a>
+        <a href="#presentes" class="nav__link">Presentes</a>
+        <a href="#recados" class="nav__link">Recados</a>
+        <a href="#rsvp" class="nav__cta">Confirmar Presença</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- 1. CAPA (HERO) & CONTAGEM REGRESSIVA -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__tag">Vamos nos casar</span>
+          <h1 class="hero__title">Evelyn <span class="amp">&amp;</span> Ramon</h1>
+          <p class="hero__date" id="heroWeddingDate">06 de Março de 2027 • 19h00</p>
+          <p class="hero__welcome">
+            Com o coração transbordando de alegria, preparamos este espaço para compartilhar com você cada detalhe do
+            nosso grande dia. Sua presença é o nosso maior presente!
+          </p>
+
+          <div class="countdown" id="countdown" aria-label="Contagem regressiva para o casamento">
+            <div class="countdown__item">
+              <span class="countdown__value" id="cdDays">00</span>
+              <span class="countdown__label">Dias</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__value" id="cdHours">00</span>
+              <span class="countdown__label">Horas</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__value" id="cdMinutes">00</span>
+              <span class="countdown__label">Minutos</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__value" id="cdSeconds">00</span>
+              <span class="countdown__label">Segundos</span>
+            </div>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#rsvp" class="btn btn--primary">Confirmar Presença</a>
+            <a href="#presentes" class="btn btn--outline">Ver Lista de Presentes</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__frame">
+            <img src="assets/WhatsApp Image 2026-12-16 at 20.52.00.jpeg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. O GRANDE DIA (CERIMÔNIA, FESTA, MAPAS, DRESS CODE, DICAS) -->
+    <section class="section section--alt" id="grande-dia">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Informações Importantes</span>
+          <h2 class="section__title">O Grande Dia</h2>
+          <p class="section__subtitle">
+            Preparamos tudo com carinho para que você aproveite cada instante com conforto e tranquilidade.
+          </p>
+          <div class="divider-floral" aria-hidden="true">✦</div>
+        </div>
+
+        <article class="ceremony-invite">
+          <div class="ceremony-invite__text">
+            <span class="event-card__badge">CONVITE</span>
+            <h3 class="ceremony-invite__title">Nossa Cerimônia de Casamento</h3>
+            <p class="ceremony-invite__copy">
+              Com muito amor, convidamos você para celebrar conosco este momento especial, íntimo e cheio de
+              significado, na <strong class="ceremony-invite__place">Igreja Católica Sagrada Família</strong>.
+            </p>
+            <p class="ceremony-invite__closing">
+              Será uma alegria ter você conosco nesse dia tão importante.
+            </p>
+          </div>
+
+          <div class="ceremony-invite__media">
+            <div class="ceremony-invite__frame">
+              <!-- Substitua pelo arquivo real da foto em frontend/assets/ -->
+              <img src="assets/WhatsApp Image 2026-12-16 at 20.52.00.jpeg" alt="Ilustração do casal Evelyn e Ramon"
+                loading="lazy"
+                onerror="this.hidden=true; if (this.nextElementSibling) this.nextElementSibling.hidden=false;">
+              <div class="ceremony-invite__placeholder" hidden>
+                <span class="ceremony-invite__monogram">E &amp; R</span>
+                <p>Espaço para a foto do casal</p>
+                <small>Adicione a imagem em <code>assets/foto-casal-cerimonia.jpg</code></small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="events-grid">
+          <article class="event-card">
+            <span class="event-card__badge">Cerimônia Religiosa &amp; Votos</span>
+            <h3 class="event-card__title">IGREJA CATÓLICA SAGRADA FAMÍLIA</h3>
+            <div class="event-card__meta">
+              <div><strong>Data:</strong> 06 de Março de 2027 (Sábado)</div>
+              <div><strong>Horário:</strong> 19h (chegada recomendada às 18h30)</div>
+              <div><strong>Endereço:</strong> Rua Rio Pardo, S/N - Novo Aleixo - MANAUS AM
+              </div>
+            </div>
+            <div class="event-card__map">
+              <iframe title="Mapa da Cerimônia - Igreja Católica Sagrada Família" loading="lazy" allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Igreja%20Cat%C3%B3lica%20Sagrada%20Fam%C3%ADlia%20AMSL%20Manaus%20AM&ll=-3.0551188,-59.9648893&z=16&output=embed">
+              </iframe>
+            </div>
+            <div class="event-card__actions">
+              <a href="https://www.google.com/maps/place/Igreja+Cat%C3%B3lica+Sagrada+Fam%C3%ADlia+AMSL/@-3.0551188,-59.9648893,828m/data=!3m2!1e3!4b1!4m6!3m5!1s0x926c1bed8c5984d7:0x40bef2dae588b48f!8m2!3d-3.0551188!4d-59.9648893!16s%2Fg%2F11sstchrzg?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                Google Maps
+              </a>
+              <a href="https://waze.com/ul?q=Igreja%20Cat%C3%B3lica%20Sagrada%20Fam%C3%ADlia%20AMSL&navigate=yes"
+                target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">
+                Abrir no Waze
+              </a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <span class="event-card__badge">Recepção &amp; Festa</span>
+            <h3 class="event-card__title">Espaço LUANA ANNENBERG</h3>
+            <div class="event-card__meta">
+              <div><strong>Data:</strong> 06 de Março de 2027 (Sábado)</div>
+              <div><strong>Horário:</strong> Logo após a cerimônia, a partir das 20:00</div>
+              <div><strong>Endereço:</strong> Rua Rio Acari, 143 Q: B - São José Operário, Manaus - AM</div>
+            </div>
+            <div class="event-card__map">
+              <iframe title="Mapa da Recepção - Espaço Luana Annenberg" loading="lazy" allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Rua%20Rio%20Acari,%20143%20-%20S%C3%A3o%20Jos%C3%A9%20Oper%C3%A1rio,%20Manaus%20-%20AM,%2069085-268&z=16&output=embed">
+              </iframe>
+            </div>
+            <div class="event-card__actions">
+              <a href="https://www.google.com/maps/place/R.+Rio+Acari,+143+-+QD+B+-+São+José+Operário,+Manaus+-+AM,+69085-268/data=!4m2!3m1!1s0x926c1b0a64ee7859:0x1f32657089860778?sa=X&ved=1t:242&ictx=111"
+                target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                Google Maps
+              </a>
+              <a href="https://waze.com/ul?q=R.+Rio+Acari,+143+-+QD+B+-+São+José+Operário,+Manaus+-+AM,+69085-268&navigate=yes"
+                target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">
+                Abrir no Waze
+              </a>
+            </div>
+          </article>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- 3. LISTA DE PRESENTES (FÍSICO OU PIX) -->
+    <section class="section" id="presentes">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Carinho em forma de presente</span>
+          <h2 class="section__title">Lista de Presentes</h2>
+          <p class="section__subtitle">
+            Se desejar nos presentear, você pode escolher entregar um <strong>presente físico</strong> ou enviar o valor
+            via <strong>Pix</strong> com toda praticidade.
+          </p>
+          <div class="divider-floral" aria-hidden="true">✦</div>
+        </div>
+
+        <div class="gifts-toolbar">
+          <div class="filter-pills" id="giftFilters" role="tablist" aria-label="Filtrar presentes por categoria">
+            <button type="button" class="filter-pill is-active" data-category="Todos">Todos</button>
+            <button type="button" class="filter-pill" data-category="Casa Nova">Casa Nova</button>
+            <button type="button" class="filter-pill" data-category="Lua de Mel">Lua de Mel</button>
+            <button type="button" class="filter-pill" data-category="Experiências">Experiências</button>
+            <button type="button" class="filter-pill" data-category="Cotas Divertidas">Cotas Divertidas</button>
+          </div>
+
+          <div class="sort-control">
+            <label for="giftSort">Ordenar:</label>
+            <select id="giftSort">
+              <option value="featured">Destaques</option>
+              <option value="price_asc">Menor valor</option>
+              <option value="price_desc">Maior valor</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="gifts-grid" id="giftsGrid">
+          <p>Carregando lista de presentes...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONFIRMAÇÃO DE PRESENÇA (RSVP) -->
+    <section class="section section--alt" id="rsvp">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">RSVP</span>
+          <h2 class="section__title">Confirme sua Presença</h2>
+          <p class="section__subtitle">
+            Sua confirmação até <strong>15 de Fevereiro de 2027</strong> nos ajuda a preparar cada detalhe da recepção
+            com
+            todo cuidado.
+          </p>
+          <div class="divider-floral" aria-hidden="true">✦</div>
+        </div>
+
+        <form class="card-form" id="rsvpForm">
+          <div class="form-grid form-grid--2">
+            <div class="form-field">
+              <label for="rsvpName">Nome completo *</label>
+              <input type="text" id="rsvpName" name="guest_name" required placeholder="Seu nome completo">
+            </div>
+
+            <div class="form-field">
+              <label for="rsvpWhatsapp">Telefone / WhatsApp *</label>
+              <input type="tel" id="rsvpWhatsapp" name="whatsapp" required placeholder="(11) 99999-9999">
+            </div>
+          </div>
+
+          <div class="form-field" style="margin-top: 1.1rem;">
+            <label>Você vai comparecer? *</label>
+            <div class="radio-pills">
+              <label class="radio-pill">
+                <input type="radio" name="attending" value="true" checked>
+                <span>Sim, estarei lá!</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="attending" value="false">
+                <span>Infelizmente não poderei ir</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="rsvpAttendanceFields">
+            <div class="form-grid form-grid--2" style="margin-top: 1.1rem;">
+              <div class="form-field">
+                <label for="rsvpAdults">Quantidade de adultos (incluindo você)</label>
+                <input type="number" id="rsvpAdults" name="adults_count" min="1" max="15" value="1">
+              </div>
+
+              <div class="form-field">
+                <label for="rsvpChildren">Quantidade de crianças</label>
+                <input type="number" id="rsvpChildren" name="children_count" min="0" max="15" value="0">
+              </div>
+            </div>
+
+            <div class="form-field" style="margin-top: 1.1rem;">
+              <label for="rsvpCompanions">Nomes dos acompanhantes</label>
+              <textarea id="rsvpCompanions" name="companions" rows="2"
+                placeholder="Liste os nomes completos dos acompanhantes (se houver)"></textarea>
+            </div>
+          </div>
+
+          <div class="form-field" style="margin-top: 1.1rem;">
+            <label for="rsvpNotes">Observações ou restrições alimentares</label>
+            <textarea id="rsvpNotes" name="notes" rows="2"
+              placeholder="Ex.: vegetariano, intolerância à lactose, alergias..."></textarea>
+          </div>
+
+          <div style="margin-top: 1.4rem;">
+            <button type="submit" class="btn btn--primary btn--block" id="rsvpSubmitBtn">
+              Enviar Confirmação
+            </button>
+          </div>
+
+          <div class="form-feedback" id="rsvpFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. MURAL DE RECADOS -->
+    <section class="section" id="recados">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">Palavras de Carinho</span>
+          <h2 class="section__title">Mural de Recados</h2>
+          <p class="section__subtitle">
+            Deixe uma mensagem especial para guardar para sempre no nosso coração — ou confira os recados de amigos e
+            familiares.
+          </p>
+          <div class="divider-floral" aria-hidden="true">✦</div>
+        </div>
+
+        <div class="wall-layout">
+          <form class="card-form" id="messageForm" style="margin: 0; max-width: none;">
+            <h3 style="font-family: var(--font-serif); font-size: 1.65rem; margin: 0 0 1rem; color: var(--olive-deep);">
+              Escreva para os noivos
+            </h3>
+            <div class="form-field">
+              <label for="msgAuthor">Seu nome *</label>
+              <input type="text" id="msgAuthor" name="author_name" required placeholder="Como deseja assinar o recado">
+            </div>
+
+            <div class="form-field" style="margin-top: 1rem;">
+              <label for="msgContent">Sua mensagem *</label>
+              <textarea id="msgContent" name="content" rows="4" required
+                placeholder="Escreva seus votos para Evelyn &amp; Ramon..."></textarea>
+            </div>
+
+            <div style="margin-top: 1.25rem;">
+              <button type="submit" class="btn btn--gold btn--block" id="msgSubmitBtn">
+                Publicar Recado no Mural
+              </button>
+            </div>
+
+            <div class="form-feedback" id="msgFeedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="messages-list" id="messagesList">
+            <p>Carregando recados...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="site-footer__names">Evelyn &amp; Ramon</p>
+      <p class="site-footer__meta">06 de Março de 2027 • Feito com amor para celebrar o nosso sim</p>
+      <a href="/admin.html" class="site-footer__admin">Área dos Noivos (Admin)</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DE ESCOLHA DE PRESENTE (FÍSICO OU VIRTUAL PIX) -->
+  <div class="modal-backdrop" id="pixModalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pixModalTitle">
+      <button type="button" class="modal__close" id="pixModalClose" aria-label="Fechar janela">&times;</button>
+
+      <div class="modal__header">
+        <span class="modal__eyebrow">Como deseja presentear?</span>
+        <h3 class="modal__title" id="pixModalTitle">Presente</h3>
+        <div class="modal__price" id="pixModalPrice">R$ 0,00</div>
+      </div>
+
+      <!-- ETAPA 1: ESCOLHA ENTRE FÍSICO OU VIRTUAL (PIX) -->
+      <div id="giftChoiceStep" class="gift-choice-step">
+        <p class="gift-choice-intro">
+          Escolha uma das opções abaixo para confirmar o seu presente para Evelyn &amp; Ramon:
+        </p>
+
+        <div class="gift-mode-grid">
+          <button type="button" class="gift-mode-card" id="choosePhysicalBtn">
+            <span class="gift-mode-card__badge">Entrega pessoal / loja</span>
+            <strong class="gift-mode-card__title">Presente Físico</strong>
+            <span class="gift-mode-card__desc">
+              Vou comprar o item e entregar aos noivos. O presente será marcado como <strong>Presenteado</strong> na
+              lista.
+            </span>
+          </button>
+
+          <button type="button" class="gift-mode-card gift-mode-card--pix" id="chooseVirtualBtn">
+            <span class="gift-mode-card__badge">Transferência instantânea</span>
+            <strong class="gift-mode-card__title">Presente Virtual (Pix)</strong>
+            <span class="gift-mode-card__desc">
+              Vou transferir o valor diretamente via QR Code ou Pix Copia e Cola.
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ETAPA 2A: PRESENTE FÍSICO -->
+      <form id="physicalGiftForm" hidden>
+        <div class="modal-step-bar">
+          <button type="button" class="btn btn--ghost btn--sm" id="physicalBackBtn">&larr; Trocar opção</button>
+          <span class="modal-step-tag">Presente Físico</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="physicalGuestName">Seu nome completo *</label>
+            <input type="text" id="physicalGuestName" required placeholder="Como os noivos vão identificar você">
+          </div>
+          <div class="form-field">
+            <label for="physicalGuestWhatsapp">Telefone / WhatsApp (opcional)</label>
+            <input type="tel" id="physicalGuestWhatsapp" placeholder="(92) 99999-9999">
+          </div>
+          <div class="form-field">
+            <label for="physicalGuestMessage">Recado para os noivos (opcional)</label>
+            <textarea id="physicalGuestMessage" rows="3"
+              placeholder="Deixe uma mensagem carinhosa para Evelyn &amp; Ramon..."></textarea>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="physicalPublishMessage" checked>
+            <span>Publicar minha mensagem no mural de recados do site.</span>
+          </label>
+        </div>
+
+        <div class="form-feedback" id="physicalFormError"></div>
+
+        <div style="margin-top: 1.25rem;">
+          <button type="submit" class="btn btn--primary btn--block" id="physicalSubmitBtn">
+            Confirmar Presente Físico
+          </button>
+        </div>
+      </form>
+
+      <!-- ETAPA 2B: PRESENTE VIRTUAL (PIX MANUAL) -->
+      <div id="virtualPixView" hidden>
+        <div class="modal-step-bar">
+          <button type="button" class="btn btn--ghost btn--sm" id="virtualBackBtn">&larr; Trocar opção</button>
+          <span class="modal-step-tag">Presente Virtual (Pix)</span>
+        </div>
+
+        <div class="pix-box">
+          <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">
+            Escaneie o QR Code ou copie a chave Pix abaixo para fazer a transferência no aplicativo do seu banco:
+          </p>
+
+          <div class="pix-qr-wrap">
+            <img id="pixQrImg" src="/assets/pix-qrcode.svg" alt="QR Code Pix para pagamento do presente">
+          </div>
+
+          <div class="pix-beneficiary" id="pixBeneficiaryInfo"></div>
+
+          <div class="pix-code-label">Chave Aleatória / Pix Copia e Cola</div>
+          <div class="pix-code-box" id="pixCodeText"></div>
+
+          <button type="button" class="btn btn--gold btn--block" id="pixCopyBtn">
+            Copiar chave / código Pix
+          </button>
+        </div>
+
+        <form id="virtualPixForm"
+          style="margin-top: 1.35rem; padding-top: 1.15rem; border-top: 1px solid var(--border-subtle);">
+          <p style="margin: 0 0 0.85rem; font-size: 0.86rem; color: var(--text-muted);">
+            Após realizar o Pix, preencha seu nome e confirme o envio para avisar os noivos:
+          </p>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="virtualGuestName">Seu nome completo *</label>
+              <input type="text" id="virtualGuestName" required placeholder="Seu nome completo">
+            </div>
+            <div class="form-field">
+              <label for="virtualGuestWhatsapp">WhatsApp (opcional)</label>
+              <input type="tel" id="virtualGuestWhatsapp" placeholder="(92) 99999-9999">
+            </div>
+            <div class="form-field">
+              <label for="virtualGuestMessage">Mensagem para os noivos (opcional)</label>
+              <textarea id="virtualGuestMessage" rows="2"
+                placeholder="Deixe uma mensagem carinhosa para Evelyn &amp; Ramon..."></textarea>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="virtualPublishMessage" checked>
+              <span>Publicar minha mensagem no mural de recados do site.</span>
+            </label>
+          </div>
+
+          <div class="form-feedback" id="virtualFormError"></div>
+
+          <div style="margin-top: 1.15rem;">
+            <button type="submit" class="btn btn--primary btn--block" id="virtualSubmitBtn">
+              Já fiz o Pix, confirmar presente
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ETAPA 3: CONFIRMAÇÃO -->
+      <div id="pixSuccessView" class="pix-success-view" hidden>
+        <div class="pix-success-icon">✓</div>
+        <h4 style="font-family: var(--font-serif); font-size: 1.9rem; margin: 0 0 0.5rem; color: var(--olive-deep);">
+          Muito obrigado pelo carinho!
+        </h4>
+        <p style="margin: 0 0 1.25rem; color: var(--text-muted); font-size: 0.94rem;" id="pixSuccessDesc">
+          Seu presente foi registrado com sucesso! Evelyn &amp; Ramon agradecem imensamente por fazer parte desse sonho.
+        </p>
+        <button type="button" class="btn btn--primary btn--block" id="pixDoneBtn">
+          Voltar para o site
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/pix.js"></script>
+</body>
+
+</html>

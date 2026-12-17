@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Cafeteira Espresso">
+  <rect width="400" height="280" fill="#EFEBE1"/>
+  <rect x="136" y="74" width="128" height="136" rx="14" fill="#FAF8F4" stroke="#5F6F52" stroke-width="2.5"/>
+  <rect x="154" y="92" width="92" height="24" rx="6" fill="#5F6F52" opacity="0.2"/>
+  <path d="M174 152 h52 v26 a18 18 0 0 1 -52 0 z" fill="#B89B5E" opacity="0.7"/>
+  <path d="M226 158 h12 a10 10 0 0 1 0 18 h-12" fill="none" stroke="#B89B5E" stroke-width="3"/>
+</svg>

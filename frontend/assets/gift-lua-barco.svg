@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Passeio de Lancha">
+  <rect width="400" height="280" fill="#F0ECE3"/>
+  <circle cx="200" cy="120" r="42" fill="#B89B5E" opacity="0.45"/>
+  <polygon points="108,166 292,166 266,198 134,198" fill="#5F6F52"/>
+  <polygon points="154,166 174,132 246,132 260,166" fill="#FAF8F4" stroke="#5F6F52" stroke-width="2"/>
+  <path d="M68 214 Q134 202 200 214 T332 214" fill="none" stroke="#7B8C6F" stroke-width="3"/>
+</svg>

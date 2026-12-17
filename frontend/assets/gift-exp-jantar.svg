@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Jantar Romântico">
+  <rect width="400" height="280" fill="#F4EFE6"/>
+  <rect x="192" y="102" width="16" height="84" rx="3" fill="#FAF8F4" stroke="#B89B5E" stroke-width="2"/>
+  <path d="M200 72 C209 84 209 98 200 102 C191 98 191 84 200 72 Z" fill="#B89B5E"/>
+  <path d="M126 112 h34 l-6 34 a11 11 0 0 1 -22 0 z" fill="#7B8C6F" opacity="0.35" stroke="#5F6F52" stroke-width="2"/>
+  <line x1="143" y1="156" x2="143" y2="196" stroke="#5F6F52" stroke-width="2.5"/>
+  <line x1="128" y1="196" x2="158" y2="196" stroke="#5F6F52" stroke-width="2.5"/>
+  <path d="M240 112 h34 l-6 34 a11 11 0 0 1 -22 0 z" fill="#7B8C6F" opacity="0.35" stroke="#5F6F52" stroke-width="2"/>
+  <line x1="257" y1="156" x2="257" y2="196" stroke="#5F6F52" stroke-width="2.5"/>
+  <line x1="242" y1="196" x2="272" y2="196" stroke="#5F6F52" stroke-width="2.5"/>
+</svg>
