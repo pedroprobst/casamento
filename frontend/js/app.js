@@ -6,13 +6,13 @@ const WEDDING_CONFIG = {
   weddingDateISO: "2027-03-06T19:00:00-03:00",
   weddingDateDisplay: "06 de Março de 2027 • 19h00",
 
-  // Configuração única do Pix Manual (substitua pela sua chave aleatória / Copia e Cola e QR Code reais)
+  // Configuração única do Pix Manual (QR Code estático e Pix Copia e Cola)
   pixConfig: {
-    beneficiaryName: "Evelyn & Ramon",
-    bankName: "Banco / Instituição dos Noivos",
-    pixKey: "00000000-0000-4000-8000-000000000000",
-    pixCopiaECola: "00000000-0000-4000-8000-000000000000",
-    qrCodeImage: "/assets/pix-qrcode.svg",
+    beneficiaryName: "Evelyn Maria Marinho Campos",
+    bankName: "PIC PAY",
+    pixKey: "04158074258",
+    pixCopiaECola: "00020126330014BR.GOV.BCB.PIX0111041580742585204000053039865802BR5901N6001C62070503***6304BEC8",
+    qrCodeImage: "/assets/qrcode-pix.png",
   },
 };
 

@@ -37,11 +37,11 @@
   function getPixConfig() {
     return (
       (window.WeddingApp && window.WeddingApp.config && window.WeddingApp.config.pixConfig) || {
-        beneficiaryName: "Evelyn & Ramon",
-        bankName: "Banco dos Noivos",
-        pixKey: "00000000-0000-4000-8000-000000000000",
-        pixCopiaECola: "00000000-0000-4000-8000-000000000000",
-        qrCodeImage: "/assets/pix-qrcode.svg",
+        beneficiaryName: "Evelyn Maria Marinho Campos",
+        bankName: "PIC PAY",
+        pixKey: "04158074258",
+        pixCopiaECola: "00020126330014BR.GOV.BCB.PIX0111041580742585204000053039865802BR5901N6001C62070503***6304BEC8",
+        qrCodeImage: "/assets/qrcode-pix.png",
       }
     );
   }
@@ -72,17 +72,17 @@
     const pixCfg = getPixConfig();
 
     if (pixQrImg) {
-      pixQrImg.src = pixCfg.qrCodeImage || "/assets/pix-qrcode.svg";
+      pixQrImg.src = pixCfg.qrCodeImage || "/assets/qrcode-pix.png";
     }
     if (pixBeneficiaryInfo) {
-      const bank = pixCfg.bankName ? ` • ${pixCfg.bankName}` : "";
+      const bank = pixCfg.bankName ? ` • Instituição: ${pixCfg.bankName}` : "";
       pixBeneficiaryInfo.textContent = `Favorecido: ${pixCfg.beneficiaryName}${bank}`;
     }
     if (pixCodeText) {
       pixCodeText.textContent = pixCfg.pixCopiaECola || pixCfg.pixKey || "";
     }
     if (pixCopyBtn) {
-      pixCopyBtn.textContent = "Copiar chave / código Pix";
+      pixCopyBtn.textContent = "Copiar código Pix";
     }
     if (virtualFormError) {
       virtualFormError.className = "form-feedback";
@@ -222,9 +222,9 @@
 
     if (copied && pixCopyBtn) {
       pixCopyBtn.textContent = "Copiado!";
-      window.WeddingApp.showToast("Chave / código Pix copiado!");
+      window.WeddingApp.showToast("Código Pix copiado!");
       window.setTimeout(() => {
-        if (pixCopyBtn) pixCopyBtn.textContent = "Copiar chave / código Pix";
+        if (pixCopyBtn) pixCopyBtn.textContent = "Copiar código Pix";
       }, 2600);
     } else {
       window.WeddingApp.showToast("Selecione e copie o código Pix manualmente.");

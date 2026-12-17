@@ -36,7 +36,7 @@ def _tlv(tag: str, value: str) -> str:
 def _build_mock_brcode(order_id: int, amount: float) -> str:
     """Gera um código Pix Copia e Cola no formato EMV para ambiente de testes."""
     txid = f"CASALEVRAM{order_id:06d}"[:25]
-    merchant_account = _tlv("00", "br.gov.bcb.pix") + _tlv("01", "pix-teste@evelyneramon.com.br")
+    merchant_account = _tlv("00", "br.gov.bcb.pix") + _tlv("01", "04158074258")
     additional_data = _tlv("05", txid)
     amount_str = f"{amount:.2f}"
 
@@ -47,8 +47,8 @@ def _build_mock_brcode(order_id: int, amount: float) -> str:
         + _tlv("53", "986")
         + _tlv("54", amount_str)
         + _tlv("58", "BR")
-        + _tlv("59", "EVELYN E RAMON")
-        + _tlv("60", "SAO PAULO")
+        + _tlv("59", "EVELYN MARIA MARINHO CAMP")
+        + _tlv("60", "MANAUS")
         + _tlv("62", additional_data)
         + "6304"
     )
